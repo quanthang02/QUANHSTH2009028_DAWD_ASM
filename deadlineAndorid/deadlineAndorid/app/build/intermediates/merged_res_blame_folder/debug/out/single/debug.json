@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.feedbackapp-merged_res-31:/drawable_button_background.xml.flat",
+        "source": "com.example.feedbackapp-main-33:/drawable/button_background.xml"
+    },
+    {
+        "merged": "com.example.feedbackapp-merged_res-31:/drawable_edittext_background.xml.flat",
+        "source": "com.example.feedbackapp-main-33:/drawable/edittext_background.xml"
+    },
+    {
+        "merged": "com.example.feedbackapp-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.feedbackapp-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.feedbackapp-merged_res-31:/drawable_spinner_background.xml.flat",
+        "source": "com.example.feedbackapp-main-33:/drawable/spinner_background.xml"
+    }
+]

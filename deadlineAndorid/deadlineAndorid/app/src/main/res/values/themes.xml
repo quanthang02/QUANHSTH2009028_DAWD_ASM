@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FeedbackApp" parent="Theme.AppCompat.Light.DarkActionBar">
+        <item name="colorPrimary">#FF9900</item>
+        <item name="colorPrimaryDark">#CC8800</item>
+        <item name="colorAccent">#FF9900</item>
+        <item name="android:windowBackground">#000000</item>
+    </style>
+</resources>
